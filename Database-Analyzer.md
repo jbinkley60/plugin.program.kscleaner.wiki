@@ -1,0 +1,22 @@
+
+The Kodi Selective Cleaner offers a powerful table analyzer for tables in the Kodi video and music databases.  It analyzes the selected table looking for unmatched entries in all related tables and providing options for viewing, CSV exporting or cleaning the tables.  
+
+Last updated October 14, 2022
+
+### Video DB Data Analyzer
+
+The video analyzer is accessed through the [main menu](https://user-images.githubusercontent.com/63779136/195961096-6f7b8493-70d0-4afe-9068-512394013349.jpg).  Clicking on the menu option will bring up a table selector to choose which table to analyze.
+
+![video_analyzer1](https://user-images.githubusercontent.com/63779136/195961100-86b91924-4afa-4aef-a7e0-86d2b5a345cb.jpg)
+
+Selecting a table will bring up the a selection option for the function to perform.
+
+![video_analyzer2](https://user-images.githubusercontent.com/63779136/195961160-95f3ce5c-c5f3-4017-bd7f-d1075fea9a56.jpg)
+
+This example shows the visual output of the actor_link table and selecting the Analyze Table option.
+
+![video_analyzer3](https://user-images.githubusercontent.com/63779136/195961209-f1f9f5df-71fe-46f3-b948-c3a3a8b28d89.jpg)
+
+
+ 
+
