@@ -17,6 +17,10 @@ This example shows the visual output of the actor_link table and selecting the A
 
 ![video_analyzer3](https://user-images.githubusercontent.com/63779136/195961209-f1f9f5df-71fe-46f3-b948-c3a3a8b28d89.jpg)
 
+If there are no unmatched records found in the table being analyzed a popup notification will appear.   This example is for the actor table.
+
+![video_analyzer4](https://user-images.githubusercontent.com/63779136/195962041-7341b9a7-dd40-4d6b-8f41-eabc272b48cb.jpg)
+
 
  
 
