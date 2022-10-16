@@ -25,7 +25,7 @@ If there are no unmatched records found in the table being analyzed a popup noti
 
 ### Video DB Data Analyzer Details
 
-For those who want to peek under the covers of the video database analyzer, here is some additional information regarding which tables are evaluated for unmatched data when selecting a Kodi video database to analyze.
+For those who want to peek under the covers of the video database analyzer, here is some additional information regarding which tables are evaluated for unmatched data when selecting a Kodi video database table to analyze.
 
 | Table Analyzed         |               Unmatched Analysis                                                            |
 |------------------------|---------------------------------------------------------------------------------------------|
