@@ -24,6 +24,10 @@ The number of backup copies to keep can be set in the addon settings.  You can c
 
 ![backup5](https://user-images.githubusercontent.com/63779136/196025598-2162417e-936a-454f-ba30-bf3cebd98ac4.jpg)
 
+The Kodi Selective Cleaner logger will record all database backups and deletion of backups which exceed the setting. 
+
+![backup7](https://user-images.githubusercontent.com/63779136/196026012-f4d51077-ca7c-443b-81ee-f4c46a5ccb45.jpg)
+
 The backup files are timestamped for easy viewing and restoration, if needed.  You may want to run regular backups even if no deletion activities are taking place.   
 
 ![backup6](https://user-images.githubusercontent.com/63779136/196025799-32c854e7-d2ad-4c77-97f5-336ad83ac161.jpg)
