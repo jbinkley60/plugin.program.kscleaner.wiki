@@ -1,5 +1,7 @@
 
-The Kodi Selective Cleaner offers a database backup utility which allows selecting which of your local databases to backup and how many backups to keep.  It is **highly recommended** that you perform backups before performing any delete operations with the Kodi Selective Cleaner.
+The Kodi Selective Cleaner offers a database backup utility which allows selecting which of your local databases to backup and how many backups to keep.  It is **highly recommended** that you perform backups before performing any delete operations with the Kodi Selective Cleaner.  This utility can also be a great way to maintain regular backups of your Kodi databases in case of corruption, data loss, system failures etc.    
+
+**Note - This utility will backup the Kodi video, music and textures databases.  It will not backup artwork and other associated files.  For that, please other Kodi tools and addons.**
 
 Last updated October 15, 2022
 
