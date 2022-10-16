@@ -33,9 +33,11 @@ For those who want to peek under the covers of the video database analyzer, here
 | Table Analyzed         |               Unmatched Analysis                                                            |
 |------------------------|---------------------------------------------------------------------------------------------|
 | actor                  | Unmatched entries against actor_link table                                                  |
-| actor_link             | Unmatched entries against actor, movie, episode, tvshow, musicvideo and season tables       |
-| art                    | Unmatched entries against sets, movie, episode, tvshow, musicvideo and season tables        |
+| actor_link             | Unmatched entries against actor, movie, episode, tvshow, musicvideo and seasons tables      |
+| art                    | Unmatched entries against sets, movie, episode, tvshow, musicvideo and seasons tables       |
 | director_link          | Unmatched entries against actor, movie, episode and musicvideo tables                       |
+| episode                | Unmatched entries against files, rating, path, uniqueid, tvshow and seasons                 |  
+
 
 
 <br>
