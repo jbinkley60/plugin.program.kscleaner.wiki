@@ -35,7 +35,7 @@ For those who want to peek under the covers of the video database analyzer, here
 | actor                  | Unmatched entries against actor_link table                                                  |
 | actor_link             | Unmatched entries against actor, movie, episode, tvshow, musicvideo and season tables       |
 | art                    | Unmatched entries against sets, movie, episode, tvshow, musicvideo and season tables        |
-
+| director_link          | Unmatched entries against actor, movie, episode and musicvideo tables                       |
 
 
 <br>
