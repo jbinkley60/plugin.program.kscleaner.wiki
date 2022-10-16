@@ -3,6 +3,8 @@ The Kodi Selective Cleaner offers a powerful table analyzer for tables in the Ko
 
 Last updated October 15, 2022
 
+ <br>
+
 ### Video DB Data Analyzer
 
 The video analyzer is accessed through the [main menu](https://user-images.githubusercontent.com/63779136/195961096-6f7b8493-70d0-4afe-9068-512394013349.jpg).  Clicking on the menu option will bring up a table selector to choose which table to analyze.
@@ -22,6 +24,7 @@ If there are no unmatched records found in the table being analyzed a popup noti
 
 ![video_analyzer4](https://user-images.githubusercontent.com/63779136/195962041-7341b9a7-dd40-4d6b-8f41-eabc272b48cb.jpg)
 
+<br>
 
 ### Video DB Data Analyzer Details
 
