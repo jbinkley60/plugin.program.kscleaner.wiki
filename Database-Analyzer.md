@@ -15,7 +15,8 @@ Selecting a table will bring up the a selection option for the function to perfo
 
 This example shows the visual output of the actor_link table and selecting the Analyze Table option.
 
-![video_analyzer3](https://user-images.githubusercontent.com/63779136/196024793-17fd7ce3-342b-497a-a4ab-9ddb8a40f8bf.jpg)
+![video_analyzer3](https://user-images.githubusercontent.com/63779136/196028437-622aa979-03f8-4f91-bb39-4fba38a6f92e.jpg)
+
 
 If there are no unmatched records found in the table being analyzed a popup notification will appear.   This example is for the actor table.
 
