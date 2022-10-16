@@ -23,5 +23,27 @@ If there are no unmatched records found in the table being analyzed a popup noti
 ![video_analyzer4](https://user-images.githubusercontent.com/63779136/195962041-7341b9a7-dd40-4d6b-8f41-eabc272b48cb.jpg)
 
 
+### Video DB Data Analyzer Details
+
+For those who want to peek under the covers of the video database analyzer, here is some additional information regarding which tables are evaluated for unmatched data when selecting a Kodi video database to analyze.
+
+| Table Analyzed         |               Unmatched Analysis                                                            |
+|------------------------|---------------------------------------------------------------------------------------------|
+| actor                  | Unmatched entries against actor_link table                                                  |
+| actor_link             | Unmatched entries against actor, movie, episode, tvshow, musicvideo and season tables       |
+| art                    | Unmatched entries against sets, movie, episode, tvshow, musicvideo and season tables        |
+
+
+
+<br>
+<br>
+<br>
+
+
+
+ 
+
+
+
  
 
