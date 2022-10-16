@@ -14,11 +14,11 @@ Kodi has multiple databases designed to provide a rich set of features to maximi
 • Movies and music videos will allow individual or multiple selections of deletions  <br>
 • Removal of all associated data with selected deletions (i.e. artwork, actors, directors, textures cache etc..)  <br>
 • Table analyzer to identify orphaned data and automatic cleaning  <br>
-• Menu item for user to backup the video database with a setting on how many backups to keep  <br>
+• Menu item for selective [database backups](https://github.com/jbinkley60/Kodi-Selective-Cleaner/wiki/Database-Backup) with a setting on how many backups to retain  <br>
 • Addon setting to remind user to backup database before starting any deletions  <br>
 • Deletion confirmation notification  <br>
 • Kodi 19 and 20 support  <br>
-• Detailed logging with history with CSV export  <br>
+• [Detailed logging](https://github.com/jbinkley60/Kodi-Selective-Cleaner/wiki/Database-Backup) with history with CSV export  <br>
      
 
 
