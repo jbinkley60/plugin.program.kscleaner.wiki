@@ -41,6 +41,8 @@ For those who want to peek under the covers of the video database analyzer, here
 | movie                  | Unmatched entries against files, rating, path, uniqueid, and sets                           |
 | musicvideo             | Unmatched entries against files and path                                                    |
 | sets                   | Unmatched entries against movies                                                            |
+| streamdetails          | Unmatched entries against files                                                             |
+
     
 
 
