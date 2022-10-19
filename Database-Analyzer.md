@@ -39,10 +39,13 @@ For those who want to peek under the covers of the video database analyzer, here
 | director_link          | Unmatched entries against actor, movie, episode and musicvideo tables                       |
 | episode                | Unmatched entries against files, rating, path, uniqueid, tvshow and seasons                 |  
 | files                  | Unmatched entries against path and streamdetails table (audio and video separately)         |
+| genre_link             | Unmatched entries against movie, episode, musicvideo and tvshow tables                      |
 | movie                  | Unmatched entries against files, rating, path, uniqueid, and sets                           |
 | musicvideo             | Unmatched entries against files and path                                                    |
+| seasons                | Unmatched entries against episode and tvshow tables                                         |  
 | sets                   | Unmatched entries against movies                                                            |
 | streamdetails          | Unmatched entries against files                                                             |
+| tag_link               | Unmatched entries against tag, episode, movie, musicvideo and tvshow                        |  
 | tvshows                | Unmatched entries against episode, rating and seasons                                       |
 | writer_link            | Unmatched entries against actor, movie and episode tables                                   |
 
