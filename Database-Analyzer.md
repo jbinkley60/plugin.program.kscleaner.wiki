@@ -15,7 +15,7 @@ Selecting a table will bring up the a selection option for the function to perfo
 
 ![video_analyzer2](https://user-images.githubusercontent.com/63779136/195961160-95f3ce5c-c5f3-4017-bd7f-d1075fea9a56.jpg)
 
-This example shows the visual output of the actor_link table and selecting the Analyze Table option.  Note that items which have a blue highlight are orphaned data records and can be cleaned by the clean function.  Items not in blue are simple unmatched data items which should be fixed but are unlikely to cause a problem with normal Kodi operations.  The complete list of items which can be cleaned can be found below in the [Details](https://github.com/jbinkley60/Kodi-Selective-Cleaner/wiki/Database-Analyzer/#video-db-data-analyzer-details).   
+This example shows the visual output of the actor_link table and selecting the Analyze Table option.  Note that items which have a blue highlight are orphaned data records and can be cleaned by the clean function.  Items not in blue are simple unmatched data items which should be fixed but are unlikely to cause a problem with normal Kodi operations.  The complete list of items which can be cleaned are found below in the [Details](https://github.com/jbinkley60/Kodi-Selective-Cleaner/wiki/Database-Analyzer/#video-db-data-analyzer-details).   
 
 ![video_analyzer6](https://user-images.githubusercontent.com/63779136/196894692-4be9b4c3-05f5-4b6c-ba58-fc9d2f17cd6c.jpg)
 
