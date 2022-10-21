@@ -1,6 +1,6 @@
 ### CSV Data Export
 
-The Kodi Selective Cleaner provides an easy way to see your Kodi Video, Music and textures databases without the need for SQL tools or similar.  The CSV export tool allows you to select one or all tall tables in these databases and export them to a CSV file format. 
+The Kodi Selective Cleaner provides an easy way to see your Kodi Video, Music and textures databases without the need for SQL tools or similar.  The CSV export tool allows you to select one, many or all tables in these databases and export them to a CSV file format. 
 
 Clicking on Export to CSV in the main menu will bring up the table selector. 
 
