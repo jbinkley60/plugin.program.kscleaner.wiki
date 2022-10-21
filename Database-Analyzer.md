@@ -1,7 +1,7 @@
 
 The Kodi Selective Cleaner offers a powerful table analyzer for tables in the Kodi video and music databases.  It analyzes the selected table looking for unmatched entries in all related tables and providing options for viewing, CSV exporting or cleaning the tables.  
 
-Last updated October 20, 2022
+Last updated October 21, 2022
 
  <br>
 
@@ -49,6 +49,24 @@ For those who want to peek under the covers of the video database analyzer, here
 | writer_link            | Unmatched entries against **actor, movie** and **episode** tables                                   |
 
 **Bold** unmatched data can be cleaned.  Other unmatched data are data integrity items which should be fixed.     
+
+<br>
+
+### Video DB Data Analyzer CSV Export
+
+In addition to providing a display output, the Video DB Data Analyzer can provide a CSV output of the results for additional analysis.
+
+![video_analyzer2](https://user-images.githubusercontent.com/63779136/195961160-95f3ce5c-c5f3-4017-bd7f-d1075fea9a56.jpg)
+
+selecting the Analyze / CSV export option will run the analyzer followed by a CSV export.  When completed a popup notification dialog will indicate completion and the location of the CSV output file.  
+ 
+![video_analyzer7](https://user-images.githubusercontent.com/63779136/197152049-576485b9-2a71-482c-84b0-c6d3ee5d46b0.jpg)
+
+The CSV files will be named: kscleaner_video_analyzer_ + the table name + a timestamp.   
+
+![video_analyzer8](https://user-images.githubusercontent.com/63779136/197152457-772e5148-b523-428d-9e65-e68bdcac4f98.jpg)
+
+The contents of the CSV file will have the same information as the GUI display and a column named clean which will be a 'Yes' or 'No' indicating whether the Video DB Analyze clean function will remove the unmatched record or not.   
 
 
 
