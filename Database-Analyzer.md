@@ -92,6 +92,11 @@ Going back into the analyzer shows that the orphaned record was removed bu the u
 
 ![clean5](https://user-images.githubusercontent.com/63779136/197371501-60549f8f-2974-4ff8-9d4f-1f8bfe6a60c7.jpg)
 
+The addon logging utility will keep track and record all changes made by the cleaner function.
+
+![clean6](https://user-images.githubusercontent.com/63779136/197372288-e4e0de5f-e2db-433a-8948-25244dbe58ce.jpg)
+
+
 
 <br>
 <br>
