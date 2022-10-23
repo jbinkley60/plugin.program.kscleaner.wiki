@@ -18,7 +18,7 @@ A progress bar will appear showing the status of the backups.
 
 ![backup2](https://user-images.githubusercontent.com/63779136/196025309-eb75d3ad-0c21-484b-a723-c15f4f5187e4.jpg)
 
-When completed a popup will appear showing whee the backups are located.  
+When completed a popup will appear showing where the backups are located.  
 
 ![backup3](https://user-images.githubusercontent.com/63779136/196025520-c9736576-c5c0-4315-b302-5685d6666e17.jpg)
 
