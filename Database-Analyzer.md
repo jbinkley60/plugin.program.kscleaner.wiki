@@ -1,7 +1,7 @@
 
 The Kodi Selective Cleaner offers a powerful table analyzer for tables in the Kodi video and music databases.  It analyzes the selected table looking for unmatched entries in all related tables and providing options for viewing, CSV exporting or cleaning the tables.  
 
-Last updated October 21, 2022
+Last updated October 22, 2022
 
  <br>
 
@@ -64,10 +64,33 @@ selecting the Analyze / CSV export option will run the analyzer followed by a CS
 
 The CSV files will be named: kscleaner_video_analyzer_ + the table name + a timestamp.   
 
-![video_analyzer8](https://user-images.githubusercontent.com/63779136/197152457-772e5148-b523-428d-9e65-e68bdcac4f98.jpg)
+![video_analyzer9](https://user-images.githubusercontent.com/63779136/197371623-c9156642-b422-47b0-a4c6-01c5c3bb23f2.jpg)
 
 The contents of the CSV file will have the same information as the GUI display and a column named clean which will be a 'Yes' or 'No' indicating whether the Video DB Analyze clean function will remove the unmatched record or not.   
 
+<br>
+
+### Video DB Data Cleaner
+
+In addition to the video DB analyzer and CSV export functions, the Kodi Selective Cleaner offers an intelligent cleaner capability to help you keep your Kodi video database clean and in better working order.  The cleaner function takes the output from the analyzer and removes orphaned data while leaving unmatched data untouched.  In this example we have the video DB movie table with both an orphaned and an unmatched record in the database.   
+
+![clean1](https://user-images.githubusercontent.com/63779136/197371386-a1ca1fe0-5746-465c-8ada-9d1656832247.jpg)
+
+To run the cleaner it is suggested to first run the analyzer to see the results in advance and then select the cleaner function.
+
+![clean2](https://user-images.githubusercontent.com/63779136/197371388-380ee9d5-92e8-41bf-8ccb-6183b4d067c6.jpg)
+
+Running the cleaner will bring up a dialog box asking you to confirm you ant to clean the selected table.
+
+![clean3](https://user-images.githubusercontent.com/63779136/197371499-d718af62-cde8-47db-860c-07c5fbaabeb7.jpg)
+
+Once the cleaner runs it will display another dialog box indicating how many orphaned record were cleaned. 
+
+![clean4](https://user-images.githubusercontent.com/63779136/197371500-29cf0d1a-fecf-4bd2-bb7c-a4500f6b347f.jpg)
+
+Going back into the analyzer shows that the orphaned record was removed bu the unmatched record remains.
+
+![clean5](https://user-images.githubusercontent.com/63779136/197371501-60549f8f-2974-4ff8-9d4f-1f8bfe6a60c7.jpg)
 
 
 <br>
