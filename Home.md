@@ -9,6 +9,7 @@ Kodi has multiple databases designed to provide a rich set of features to maximi
 ###  Planned Features
 
 • Database visualizer allowing selection either movies, tvshows, or music videos <br>
+• Supports both Kodi local and MySQL databases <br>
 • [CSV Export](https://github.com/jbinkley60/Kodi-Selective-Cleaner/wiki/Export-to-CSV-File) of most tables in the Kodi video and music databases  <br>
 • TV Shows will give the option of an entire season(s) or episode(s) within a season  <br>
 • Movies and music videos will allow individual or multiple selections of deletions  <br>
