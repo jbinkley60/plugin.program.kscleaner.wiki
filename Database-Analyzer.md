@@ -1,7 +1,7 @@
 
 The Kodi Selective Cleaner offers a powerful table analyzer for tables in the Kodi video and music databases.  It analyzes the selected table looking for unmatched entries in all related tables and providing options for viewing, CSV exporting or cleaning the tables.  
 
-Last updated October 23, 2022
+Last updated March 26, 2023
 
  <br>
 
@@ -32,12 +32,12 @@ For those who want to peek under the covers of the video database analyzer, here
 
 | Table Analyzed         |               Unmatched Analysis                                                            |
 |------------------------|---------------------------------------------------------------------------------------------|
-| actor                  | Unmatched entries against **actor_link** table                                                  |
+| actor                  | Unmatched entries against **actor_link, director_link and writer_link** tables              |
 | actor_link             | Unmatched entries against **actor, movie, episode, tvshow, musicvideo** and **seasons** tables      |
 | art                    | Unmatched entries against **sets, movie, episode, tvshow, musicvideo** and **seasons** tables       |
 | director_link          | Unmatched entries against **actor, movie, episode** and **musicvideo** tables                       |
 | episode                | Unmatched entries against **files**, rating, path, uniqueid, tvshow and seasons                 |  
-| files                  | Unmatched entries against **path** and streamdetails table (audio and video separately)         |
+| files                  | Unmatched entries against **path** and streamdetails tables (audio and video separately)         |
 | genre_link             | Unmatched entries against **movie, episode, musicvideo** and **tvshow** tables                      |
 | movie                  | Unmatched entries against **files**, rating, path, uniqueid, and sets                           |
 | musicvideo             | Unmatched entries against **files** and path                                                    |
