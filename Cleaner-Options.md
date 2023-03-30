@@ -27,10 +27,10 @@ Once you change the database type to MySQL the addon looks at your [advancedsett
 
 For the actual MySQL database name the order of operation:
 
-First Check the addon database name values.  
-If they are not Default then the addon will look to the advancedsettings.xml file for a database name in the configuration.  
-If a name is found in the advancedsettings.xml file the proper database version number will be appended (i.e. myvideos will become myvideos121).  
-If the addon settings is Default and no name is populated in advancesettings.xml the addon will default to the standard Kodi database names which can be found [found here](https://kodi.wiki/index.php?title=Databases&action=edit&section=4).
+* First Check the addon database name values.  
+* If they are not Default then the addon will look to the advancedsettings.xml file for a database name in the configuration.  
+* If a name is found in the advancedsettings.xml file the proper database version number will be appended (i.e. myvideos will become myvideos121).  
+* If the addon settings is Default and no name is populated in advancesettings.xml the addon will default to the standard Kodi database names which can be found [found here](https://kodi.wiki/index.php?title=Databases&action=edit&section=4).
 
 
  <br>
