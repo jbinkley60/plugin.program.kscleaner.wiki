@@ -1,3 +1,5 @@
+### Addon Settings
+
 
 The Kodi selective Cleaner has a few options to support connecting to Local Kodi databases, MySQL databases, limit the number of database backups to keep and to adjust the level of cleaning on the video database files table.  <br>
 
@@ -21,8 +23,22 @@ The Kodi Selective Cleaner supports analyzing and cleaning both Kodi local datab
 
 The option of changing your MySQL database name in the settings becomes available when you select the MySQL database type option for the respective database.  To properly connect to your MySQL database, the Kodi Selective Cleaner has 3 options for defining your database type and name.  
 
-Once you change the database type to MySQL the addon looks at your [advancedsettings.xml](https://kodi.wiki/view/MySQL/Setting_up_Kodi) file to get the proper configuration information.  The addon will grab the host name, IP address, port # and database name from.  It there is a problem connecting to your MySQL server the addon will display a pop dialog box indicating the problem as well as writing an error to the logging facility.
+Once you change the database type to MySQL the addon looks at your [advancedsettings.xml](https://kodi.wiki/view/MySQL/Setting_up_Kodi) file to get the proper configuration information.  The addon will grab the host name, IP address, port # and database name from.  It there is a problem connecting to your MySQL server the addon will display a pop dialog box indicating the problem as well as writing an error to the [logging facility](https://github.com/jbinkley60/Kodi-Selective-Cleaner/wiki/View-Logs).
 
+For the actual MySQL database name the order of operation:
+
+First Check the addon database name values.  
+If they are not Default then the addon will look to the advancedsettings.xml file for a database name in the configuration.  
+If a name is found in the advancedsettings.xml file the proper database version number will be appended (i.e. myvideos will become myvideos121).  
+If the addon settings is Default and no name is populated in advancesettings.xml the addon will default to the standard Kodi database names which can be found [found here](https://kodi.wiki/index.php?title=Databases&action=edit&section=4).
+
+
+ <br>
+<br>
+<br>
+
+
+ 
 
 
 
