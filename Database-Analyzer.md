@@ -1,7 +1,7 @@
 
 The Kodi Selective Cleaner offers a powerful table analyzer for tables in the Kodi video and music databases.  It analyzes the selected table looking for unmatched entries in all related tables and providing options for viewing, CSV exporting or cleaning the tables.  
 
-Last updated March 26, 2023
+Last updated March 31, 2023
 
  <br>
 
@@ -15,9 +15,11 @@ Selecting a table will bring up the a selection option for the function to perfo
 
 ![video_analyzer2](https://user-images.githubusercontent.com/63779136/195961160-95f3ce5c-c5f3-4017-bd7f-d1075fea9a56.jpg)
 
-This example shows the visual output of the actor_link table and selecting the Analyze Table option.  Note that items which have a blue highlight are orphaned data records and can be cleaned by the clean function.  Items not in blue are simple unmatched data integrity items which should be fixed but are unlikely to cause a problem with normal Kodi operations.  The complete list of items which can be cleaned are found below in the [Details](https://github.com/jbinkley60/Kodi-Selective-Cleaner/wiki/Database-Analyzer/#video-db-data-analyzer-details).   
+This example shows the visual output of the episode table and selecting the Analyze Table option.  Note that items which have a blue highlight are orphaned data records and can be cleaned by the clean function.  Items not in blue are simple unmatched data integrity items which should be fixed but are unlikely to cause a problem with normal Kodi operations.  The counts show the orphaned records and those which have data integrity mismatches.  The complete list of items which can be cleaned are found below in the [Details](https://github.com/jbinkley60/Kodi-Selective-Cleaner/wiki/Database-Analyzer/#video-db-data-analyzer-details).   
 
-![video_analyzer6](https://user-images.githubusercontent.com/63779136/196894692-4be9b4c3-05f5-4b6c-ba58-fc9d2f17cd6c.jpg)
+
+![video_analyzer11](https://user-images.githubusercontent.com/63779136/229076719-dafacf68-4d8e-4a07-9358-9c75374d5272.jpg)
+
 
 
 If there are no unmatched records found in the table being analyzed a popup notification will appear.   This example is for the actor table.
