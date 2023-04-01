@@ -1,7 +1,7 @@
 
 The Kodi Selective Cleaner offers a powerful table analyzer for tables in the Kodi video and music databases.  It analyzes the selected table looking for unmatched entries in all related tables and providing options for viewing, CSV exporting or cleaning the tables.  
 
-Last updated March 31, 2023
+Last updated April 1, 2023
 
  <br>
 
@@ -38,8 +38,9 @@ For those who want to peek under the covers of the video database analyzer, here
 | actor_link             | Unmatched entries against **actor, movie, episode, tvshow, musicvideo** and **seasons** tables      |
 | art                    | Unmatched entries against **sets, movie, episode, tvshow, musicvideo** and **seasons** tables       |
 | director_link          | Unmatched entries against **actor, movie, episode** and **musicvideo** tables                       |
-| episode                | Unmatched entries against **files**, rating, path, uniqueid, tvshow and seasons                 |  
-| files                  | Unmatched entries against **path** and streamdetails tables (audio and video separately)         |
+| episode                | Unmatched entries against **files**, rating, path, uniqueid, tvshow and seasons                 |
+| files                  | Unmatched entries against **path**                                                              |  
+| files strict (Note 1)  | Unmatched entries against **episode, movie and musicvideo** and streamdetails tables (audio and video separately)  |
 | genre_link             | Unmatched entries against **movie, episode, musicvideo** and **tvshow** tables                      |
 | movie                  | Unmatched entries against **files**, rating, path, uniqueid, and sets                           |
 | musicvideo             | Unmatched entries against **files** and path                                                    |
@@ -50,7 +51,9 @@ For those who want to peek under the covers of the video database analyzer, here
 | tvshows                | Unmatched entries against episode, rating and **seasons**                                       |
 | writer_link            | Unmatched entries against **actor, movie** and **episode** tables                                   |
 
-**Bold** unmatched data can be cleaned.  Other unmatched data are data integrity items which should be fixed.     
+**Bold** unmatched data can be cleaned.  Other unmatched data are data integrity items which should be fixed.    <br>
+
+**Note 1** - Use File table strict mode carefully.  Strict mode cleaning will remove file table entries that do not match against the movie, episode or musicvideo tables.  This can be helpful in removing Internet downloaded and other temporary content but can also remove tile table entries / resume points for content added to the file table by other addons.  Please  review the analyze table contents carefully before cleaning in strict mode.
 
 <br>
 
