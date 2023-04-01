@@ -53,7 +53,7 @@ For those who want to peek under the covers of the video database analyzer, here
 
 **Bold** unmatched data can be cleaned.  Other unmatched data are data integrity items which should be fixed.    <br>
 
-**Note 1** - Use File table strict mode carefully.  Strict mode cleaning will remove file table entries that do not match against the movie, episode or musicvideo tables.  This can be helpful in removing Internet downloaded and other temporary content but can also remove tile table entries / resume points for content added to the file table by other addons.  Please  review the analyze table contents carefully before cleaning in strict mode.
+**Note 1** - Use files table strict mode carefully.  Strict mode cleaning will remove file table entries that do not match against the movie, episode or musicvideo tables.  This can be helpful in removing Internet downloaded and other temporary content but can also remove tile table entries / resume points for content added to the file table by other addons.  Please  review the analyze table contents carefully before cleaning in strict mode.
 
 <br>
 
