@@ -32,24 +32,24 @@ If there are no unmatched records found in the table being analyzed a popup noti
 
 For those who want to peek under the covers of the video database analyzer, here is some additional information regarding which tables are evaluated for unmatched data when selecting a Kodi video database table to analyze.
 
-| Table Analyzed           |               Unmatched Analysis                                                            |
-|--------------------------|---------------------------------------------------------------------------------------------|
-| actor                    | Unmatched entries against **actor_link, director_link and writer_link** tables              |
-| actor_link               | Unmatched entries against **actor, movie, episode, tvshow, musicvideo** and **seasons** tables      |
-| art                      | Unmatched entries against **sets, movie, episode, tvshow, musicvideo** and **seasons** tables       |
-| director_link            | Unmatched entries against **actor, movie, episode** and **musicvideo** tables                       |
-| episode                  | Unmatched entries against **files**, rating, path, uniqueid, tvshow and seasons                 |
-| files                    | Unmatched entries against **path**                                                              |  
-| files strict (Note 1)    | Unmatched entries against **episode, movie and musicvideo** and streamdetails tables (audio and video separately)  |
-| genre_link               | Unmatched entries against **movie, episode, musicvideo** and **tvshow** tables                      |
-| movie                    | Unmatched entries against **files**, rating, path, uniqueid, and sets                           |
-| musicvideo               | Unmatched entries against **files** and path                                                    |
-| seasons                  | Unmatched entries against **episode** and **tvshow** tables                                         |  
-| sets                     | Unmatched entries against **movies**                                                            |
-| streamdetails            | Unmatched entries against **files**                                                             |
-| tag_link                 | Unmatched entries against **tag, episode, movie, musicvideo** and **tvshow**                        |  
-| tvshows                  | Unmatched entries against episode, rating and **seasons**                                       |
-| writer_link              | Unmatched entries against **actor, movie** and **episode** tables                                   |
+| Table Analyzed             |               Unmatched Analysis                                                            |
+|----------------------------|---------------------------------------------------------------------------------------------|
+| actor                      | Unmatched entries against **actor_link, director_link and writer_link** tables              |
+| actor_link                 | Unmatched entries against **actor, movie, episode, tvshow, musicvideo** and **seasons** tables      |
+| art                        | Unmatched entries against **sets, movie, episode, tvshow, musicvideo** and **seasons** tables       |
+| director_link              | Unmatched entries against **actor, movie, episode** and **musicvideo** tables                       |
+| episode                    | Unmatched entries against **files**, rating, path, uniqueid, tvshow and seasons                 |
+| files                      | Unmatched entries against **path**                                                              |  
+| files strict (Note 1)      | Unmatched entries against **episode, movie and musicvideo** and streamdetails tables (audio and video separately)  |
+| genre_link                 | Unmatched entries against **movie, episode, musicvideo** and **tvshow** tables                      |
+| movie                      | Unmatched entries against **files**, rating, path, uniqueid, and sets                           |
+| musicvideo                 | Unmatched entries against **files** and path                                                    |
+| seasons                    | Unmatched entries against **episode** and **tvshow** tables                                         |  
+| sets                       | Unmatched entries against **movies**                                                            |
+| streamdetails              | Unmatched entries against **files**                                                             |
+| tag_link                   | Unmatched entries against **tag, episode, movie, musicvideo** and **tvshow**                        |  
+| tvshows                    | Unmatched entries against episode, rating and **seasons**                                       |
+| writer_link                | Unmatched entries against **actor, movie** and **episode** tables                                   |
 
 **Bold** unmatched data can be cleaned.  Other unmatched data are data integrity items which should be fixed.    <br>
 
