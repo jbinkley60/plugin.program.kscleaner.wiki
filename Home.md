@@ -4,7 +4,7 @@
 
 ### Overview
 
-Kodi has multiple databases designed to provide a rich set of features to maximize your viewing and listening experience.  Historically though the embedded Kodi tools and addons have left users with a complex environment without proper control.  This ends up causing various metadata issues, requires using complex SQL tools and more.  The goal of the Kodi Selective Cleaner is to help users gt back management of their Kodi environment and spend less time maintain their databases. 
+Kodi has multiple databases designed to provide a rich set of features to maximize your viewing and listening experience.  Historically though the embedded Kodi tools and addons have left users with a complex environment without proper control.  This ends up causing various metadata issues, requires using complex SQL tools and more.  The goal of the Kodi Selective Cleaner is to help users get back management of their Kodi environment and spend less time maintain their databases. 
 
 ###  Planned Features
 
