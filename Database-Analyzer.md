@@ -1,7 +1,7 @@
 
 The Kodi Selective Cleaner offers a powerful table analyzer for tables in the Kodi video and music databases.  It analyzes the selected table looking for unmatched entries in all related tables and providing options for viewing, CSV exporting or cleaning the tables.  
 
-Last updated April 1, 2023
+Last updated August 28, 2023
 
  <br>
 
@@ -44,6 +44,7 @@ For those who want to peek under the covers of the video database analyzer, here
 | genre_link                 | Unmatched entries against **movie, episode, musicvideo** and **tvshow** tables                      |
 | movie                      | Unmatched entries against **files**, rating, path, uniqueid, and sets                           |
 | musicvideo                 | Unmatched entries against **files** and path                                                    |
+| path                       | Unmatched entries against **files** and path entry is not a parent path                                 |
 | seasons                    | Unmatched entries against **episode** and **tvshow** tables                                         |  
 | sets                       | Unmatched entries against **movies**                                                            |
 | streamdetails              | Unmatched entries against **files**                                                             |
