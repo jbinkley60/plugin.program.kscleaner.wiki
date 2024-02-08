@@ -3,7 +3,8 @@
 
 The Kodi selective Cleaner has a few options to support connecting to Local Kodi databases, MySQL databases, limit the number of database backups to keep and to adjust the level of cleaning on the video database files table.  <br>
 
-![settings1](https://user-images.githubusercontent.com/63779136/228915853-53801948-1641-48b7-a4af-fa091b7d6abb.jpg)
+![settings2](https://github.com/jbinkley60/plugin.program.kscleaner/assets/63779136/2b191c82-b135-469e-ad19-ddea54406500)
+
 
 <br>
 
@@ -13,7 +14,8 @@ The Kodi selective Cleaner has a few options to support connecting to Local Kodi
 **MySQL Video Database Name** - Enter a new value for your MySQL video DB name to override your advancedsettings.xml file name or default.   <br>
 **MySQL Video Music Name** - Enter a new value for your MySQL music DB name to override your advancedsettings.xml file name or default.    <br>
 **Video DB File Table Strict Cleaning** - Enable to enforce file table entries are matched to movies, music and music video table entries.  The default is disabled. <br>
-
+**Verify MusicDB Triggers** - When enabled Kodi Selective Cleaner will verify and repair any missing triggers in the MusicDB database.  This is to address a Kodi big <br>
+**Clean All Tables Option** - This option adds a menu selection to the Video analyzer which allows cleaning all tables at once vs. table-by-table.
 <br>
 
 
@@ -29,7 +31,7 @@ For the actual MySQL database name the order of operation:
 
 * First Check the addon database name values.  
 * If they are not Default then the addon will look to the advancedsettings.xml file for a database name in the configuration.  
-* If a name is found in the advancedsettings.xml file the proper database version number will be appended (i.e. myvideos will become myvideos121).  
+* If they are not Default a name is found in the advancedsettings.xml file the proper database version number will be appended (i.e. myvideos will become myvideos121).  
 * If the addon settings is Default and no name is populated in advancesettings.xml the addon will default to the standard Kodi database names which can be found [found here](https://kodi.wiki/index.php?title=Databases&action=edit&section=4).
 
 
