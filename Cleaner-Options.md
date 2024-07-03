@@ -1,4 +1,4 @@
-This page last updated July 3, 2024
+Last updated July 3, 2024
 
 ### Addon Settings
 
