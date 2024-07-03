@@ -11,9 +11,9 @@ Kodi has multiple databases designed to provide a rich set of features to maximi
 • Database visualizer allowing selection either movies, tvshows, or music videos <br>
 • Supports both Kodi local and MySQL databases <br>
 • [CSV Export](https://github.com/jbinkley60/plugin.program.kscleaner/wiki/Export-to-CSV-File) of most tables in the Kodi video and music databases  <br>
-• TV Shows will give the option of an entire season(s) or episode(s) within a season  <br>
-• Movies and music videos will allow individual or multiple selections of deletions  <br>
-• Removal of all associated data with selected deletions (i.e. artwork, actors, directors, textures cache etc..)  <br>
+• TV Shows will give the option of an entire season(s) or episode(s) within a season  *****Future**   <br> 
+• Movies and music videos will allow individual or multiple selections of deletions  *****Future**   <br> 
+• Removal of all associated data with selected deletions (i.e. artwork, actors, directors, textures cache etc..) *****Future**   <br> 
 • [Database analyzer](https://github.com/jbinkley60/plugin.program.kscleaner/wiki/Database-Analyzer) to identify orphaned data and automatic cleaning  <br>
 • Menu item for selective [database backups](
 https://github.com/jbinkley60/plugin.program.kscleaner/wiki/Database-Backup) with a setting on how many backups to retain  <br>
