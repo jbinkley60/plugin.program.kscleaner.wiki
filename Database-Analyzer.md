@@ -1,7 +1,7 @@
 
-The Kodi Selective Cleaner offers a powerful table analyzer for tables in the Kodi video and music databases.  It analyzes the selected table looking for unmatched entries in all related tables and providing options for viewing, CSV exporting or cleaning the tables.  
+The Kodi Selective Cleaner offers a powerful table analyzer for tables in the Kodi video and music (future)  databases.  It analyzes the selected table looking for unmatched entries in all related tables and providing options for viewing, CSV exporting or cleaning the tables.  
 
-Last updated April 28, 2024
+Last updated July 3, 2024
 
  <br>
 
@@ -104,6 +104,33 @@ The addon logging utility will keep track and record all changes made by the cle
 
 ![clean6](https://user-images.githubusercontent.com/63779136/197372288-e4e0de5f-e2db-433a-8948-25244dbe58ce.jpg)
 
+<br>
+
+### Analyze - Clean All
+
+Kodi Selective Cleaner now has [addon settings](https://github.com/jbinkley60/plugin.program.kscleaner/wiki/Cleaner-Options#video-db) to add Analyzing All and Cleaning All tables menu items in the Video Database Analyzer vs. doing each one individually.  When enabled you will see the menu items added at the top of the table selector in the Video Database Analyzer menu.
+
+
+![video_analyzer12](https://github.com/jbinkley60/plugin.program.kscleaner/assets/63779136/8990012a-32e2-4cb2-a206-4fddddae76d4)
+
+
+When selecting the Clean all you will be prompted to ensure you really want to clean everything.  This cannot be undone except by a database restore.
+
+![video_analyzer13](https://github.com/jbinkley60/plugin.program.kscleaner/assets/63779136/df4e4ea6-3760-462a-b97c-f755a527e09d)
+
+**It is highly recommended** that if you don't want to do an individual table-by-table approach prior to performing a Clean All Tables function that you perform an Analyze All Table function and review the output.  Depending upon the addon setting your results will either be displayed in the Kodi GUI, written to a file or both.  
+
+The output from an Analyze All Tables function is the combination of running this for each table individually.
+
+**GUI Sample Analysis** <br>
+
+![video_analyzer14](https://github.com/jbinkley60/plugin.program.kscleaner/assets/63779136/2f102404-8bf9-45f7-921d-721b7b863a78)
+
+
+**Text File Analysis** <br>
+
+![video_analyzer15](https://github.com/jbinkley60/plugin.program.kscleaner/assets/63779136/0ce56b48-55aa-4a0a-843b-12a8c4ec5ea9)
+
 
 
 <br>
@@ -112,9 +139,4 @@ The addon logging utility will keep track and record all changes made by the cle
 
 
 
- 
-
-
-
- 
 
