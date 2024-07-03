@@ -1,9 +1,11 @@
+This page last updated July 3, 2024
+
 ### Addon Settings
 
 
 The Kodi selective Cleaner has a few options to support connecting to Local Kodi databases, MySQL databases, limit the number of database backups to keep and to adjust the level of cleaning on the video database files table.  <br>
 
-![settings2](https://github.com/jbinkley60/plugin.program.kscleaner/assets/63779136/2b191c82-b135-469e-ad19-ddea54406500)
+![setting3](https://github.com/jbinkley60/plugin.program.kscleaner/assets/63779136/d8732377-2bd3-4ab3-aa95-53a78ac62c9a)
 
 
 <br>
@@ -13,9 +15,8 @@ The Kodi selective Cleaner has a few options to support connecting to Local Kodi
 **Select Video Database Type** - Selects the music database type Kodi is using - The default is Kodi local.  <br>
 **MySQL Video Database Name** - Enter a new value for your MySQL video DB name to override your advancedsettings.xml file name or default.   <br>
 **MySQL Video Music Name** - Enter a new value for your MySQL music DB name to override your advancedsettings.xml file name or default.    <br>
-**Video DB File Table Strict Cleaning** - Enable to enforce file table entries are matched to movies, music and music video table entries.  The default is disabled. <br>
-**Verify MusicDB Triggers** - When enabled Kodi Selective Cleaner will verify and repair any missing triggers in the MusicDB database.  This is to address a Kodi big <br>
-**Clean All Tables Option** - This option adds a menu selection to the Video analyzer which allows cleaning all tables at once vs. table-by-table.
+**Retain Analysis Files** - Enabled keeps all copies of analysis text files and CSV output files.  Disabled only keeps the copies during the current KS Cleaner session and old files are deleted when the addon restarts.  Enabled is default.  This option can be helpful when you are running Kodi on devices with limited storage capacity <br>
+
 <br>
 
 
@@ -36,14 +37,35 @@ For the actual MySQL database name the order of operation:
 
 
  <br>
+
+### Video DB
+
+Settings in this section affect how KS Cleaner works with your Kodi video database.
+
+![setting4](https://github.com/jbinkley60/plugin.program.kscleaner/assets/63779136/e7d732a2-d7ed-4557-a253-f65fa7604af2)
+
+**Analyze All Tables Option** - This option adds a menu selection to the Video analyzer which allows analyzing all tables at once vs. table-by-table. You can specify the output format to be either GUI, a text file or both.  Off removes this menu option from the video database analyzer.  Default is GUI.<br>
+**Clean All Tables Option** - This option adds a menu selection to the Video analyzer which allows cleaning all tables at once vs. table-by-table. <br>
+**Video DB File Table Strict Cleaning** - Enable to enforce file table entries are matched to movies, music and music video table entries.  The default is disabled. <br>
+**Duplicate Video Media Analysis** - When enabled adds a Video analyzer option to enable finding duplicate movies, TV episodes and music video items in your Kodi library. You can specify the output format to be either GUI, a text file or both.  Off removes this menu option from the video database analyzer.  Default is GUI.<br> 
+**Enhanced Duplicate Episode Analysis **- Normal episode duplicate analysis compares the TV Show, Season and Episode.  Enhanced adds the episode first aired time.  This is to handle situations when multiple TV Shows do not have a unique TV Show name, don't follow the standard Kodi s0xe00x naming standard or show up as false positive duplicates.  Default is disabled. <br>
+
+
+
+<br>
+
+### Music DB
+
+Settings in this section affect how KS Cleaner works with your Kodi music database.
+
+![setting5](https://github.com/jbinkley60/plugin.program.kscleaner/assets/63779136/10daf70b-6465-49fd-8540-1095be82cdd1)
+
+**Verify MusicDB Triggers** - When enabled Kodi Selective Cleaner will verify and repair any missing triggers in the MusicDB database.  This is to address an earlier Kodi bug which has been fixed in recent releases. Default is disabled.  This feature may be removed at some point in the future.<br>
+
 <br>
 <br>
-
-
- 
-
-
-
+<br>
+<br>
 
 
   
