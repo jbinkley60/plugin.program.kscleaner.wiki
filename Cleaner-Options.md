@@ -48,7 +48,7 @@ Settings in this section affect how KS Cleaner works with your Kodi video databa
 **Clean All Tables Option** - This option adds a menu selection to the Video analyzer which allows cleaning all tables at once vs. table-by-table. <br>
 **Video DB File Table Strict Cleaning** - Enable to enforce file table entries are matched to movies, music and music video table entries.  The default is disabled. <br>
 **Duplicate Video Media Analysis** - When enabled adds a Video analyzer option to enable finding duplicate movies, TV episodes and music video items in your Kodi library. You can specify the output format to be either GUI, a text file or both.  Off removes this menu option from the video database analyzer.  Default is GUI.<br> 
-**Enhanced Duplicate Episode Analysis **- Normal episode duplicate analysis compares the TV Show, Season and Episode.  Enhanced adds the episode first aired time.  This is to handle situations when multiple TV Shows do not have a unique TV Show name, don't follow the standard Kodi s0xe00x naming standard or show up as false positive duplicates.  Default is disabled. <br>
+**Enhanced Duplicate Episode Analysis** - Normal episode duplicate analysis compares the TV Show, Season and Episode.  Enhanced adds the episode first aired time.  This is to handle situations when multiple TV Shows do not have a unique TV Show name, don't follow the standard Kodi s0xe00x naming standard or show up as false positive duplicates.  Default is disabled. <br>
 
 
 
