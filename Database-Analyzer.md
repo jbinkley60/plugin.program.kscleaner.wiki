@@ -130,8 +130,55 @@ The output from an Analyze All Tables function is the combination of running thi
 
 ![video_analyzer15](https://github.com/jbinkley60/plugin.program.kscleaner/assets/63779136/0ce56b48-55aa-4a0a-843b-12a8c4ec5ea9)
 
+<br>
 
-###Duplicate Video Media Analysis
+### Duplicate Video Media Analysis
+
+Beginning with version 1.0.7, the Kodi Selective Cleaner now offers a duplicate video media analysis feature to help find duplicate files, movies, TV episodes and music videos.  This feature is enabled in the [addon settings](https://github.com/jbinkley60/plugin.program.kscleaner/wiki/Cleaner-Options#video-db) and allows outputting the results either to the GUI, to a text file or both.
+
+When enabled an additional menu item will appear at the top of the table selector menu.
+
+![video_analyzer17](https://github.com/jbinkley60/plugin.program.kscleaner/assets/63779136/1af0efcb-14a1-4ff3-a220-5f2af596f201)
+
+You will then be prompted with a multi-selector menu dialog as to what you want to analyze for duplicates.  You can select any or all of the items.
+
+
+![video_analyzer16](https://github.com/jbinkley60/plugin.program.kscleaner/assets/63779136/3ef75e91-51ec-4a6b-9444-3e6ec03810a6)
+
+Here are two sample GUI outputs:
+
+Duplicate movie analysis with no duplicates found.
+ 
+![video_analyzer18](https://github.com/jbinkley60/plugin.program.kscleaner/assets/63779136/de3e110e-0b91-4099-81c2-52fcc724cb53)
+
+
+Duplicate TV Episode analysis with duplicates found.
+
+
+![video_analyzer19](https://github.com/jbinkley60/plugin.program.kscleaner/assets/63779136/522707f4-177d-41f6-80ef-90d39da28116)
+
+The duplicate video media analysis performs two checks for each media type, first by title or episode and then second by file name.  Here are more details on the exact analysis performed by media type.  Note that for TV Episodes there is an [addon setting](https://github.com/jbinkley60/plugin.program.kscleaner/wiki/Cleaner-Options#video-db) to utilize enhanced duplicate analysis.  This is to help with situations where folks may utilize duplicate naming for multipart TV episodes which cause unwanted false positives.  The recommendation is to start with enhanced analysis being disabled and only enable if you are sing many unwanted false positive duplicates.  
+
+| Duplicate analysis                        |                  Analysis Details                                                           |
+|-------------------------------------------|---------------------------------------------------------------------------------------------|
+| Movies by Title                           | Duplicate movie titles (column c00) in the movie_view table                                 |
+| Movies by File                            | Duplicate movie file names (strFileName) in the movie_view table                            |
+| Episodes by Show, Episode and Season      | Analyzes episode title, season and episode (columns strTitle, c12, c13) in episode_view table      |
+| Enhanced Episodes by Show, Episode and Season | Analyzes episode title, season, episode, aired date (columns strTitle, c12, c13, c05) in episode_view table       |
+| Episodes by File                          | Duplicate episode file names (strFileName) in the episode_view table                        |
+| Enhanced Episodes by File                 | Analyzes episode file name, season, episode (columns strFileName, c12, c13) in episode_view table|
+| Music Videos by Title                     | Duplicate music video titles (column c00) in the musicvideo_view table                      |
+| Music Videos by File                      | Duplicate music video file names (strFileName) in the musicvideo_view table                 |                                                
+
+**Notes:**
+
+All duplicate matches are exact matches and not like matches.  Thus title.mkv would not match title.2020.h264.mkv <br>
+Normal episode duplicate analysis by file expects TV episode file name to follow that Kodi s0xe00x naming convention.
+
+ 
+
+
+
 
 <br>
 <br>
