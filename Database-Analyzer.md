@@ -1,4 +1,4 @@
-Last updated July 3, 2024 <br><br>
+Last updated July 4, 2024 <br><br>
 
 The Kodi Selective Cleaner offers a powerful table analyzer for tables in the Kodi video and music (future)  databases.  It analyzes the selected table looking for unmatched entries in all related tables and providing options for viewing, CSV exporting or cleaning the tables.  
 
@@ -131,6 +131,7 @@ The output from an Analyze All Tables function is the combination of running thi
 ![video_analyzer15](https://github.com/jbinkley60/plugin.program.kscleaner/assets/63779136/0ce56b48-55aa-4a0a-843b-12a8c4ec5ea9)
 
 
+###Duplicate Video Media Analysis
 
 <br>
 <br>
