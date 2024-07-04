@@ -157,7 +157,9 @@ Duplicate TV Episode analysis with duplicates found.
 
 ![video_analyzer19](https://github.com/jbinkley60/plugin.program.kscleaner/assets/63779136/522707f4-177d-41f6-80ef-90d39da28116)
 
-The duplicate video media analysis performs two checks for each media type, first by title or episode and then second by file name.  Here are more details on the exact analysis performed by media type.  Note that for TV Episodes there is an [addon setting](https://github.com/jbinkley60/plugin.program.kscleaner/wiki/Cleaner-Options#video-db) to utilize enhanced duplicate analysis.  This is to help with situations where folks may utilize duplicate naming for multipart TV episodes which cause unwanted false positives.  The recommendation is to start with enhanced analysis being disabled and only enable if you are sing many unwanted false positive duplicates.  
+The duplicate video media analysis performs two checks for each media type, first by title or episode and then second by file name.  <br>
+
+Here are more details on the exact analysis performed by media type.  Note that for TV Episodes there is an [addon setting](https://github.com/jbinkley60/plugin.program.kscleaner/wiki/Cleaner-Options#video-db) to utilize enhanced duplicate analysis.  This is to help with situations where folks may utilize duplicate naming for multipart TV episodes which cause unwanted false positives.  The recommendation is to start with enhanced analysis being disabled and only enable if you are seeing many unwanted false positive duplicates.  
 
 | Duplicate analysis                        |                  Analysis Details                                                           |
 |-------------------------------------------|---------------------------------------------------------------------------------------------|
