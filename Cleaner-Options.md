@@ -1,11 +1,12 @@
-Last updated July 3, 2024
+Last updated November 22, 2024
 
 ### Addon Settings
 
 
 The Kodi selective Cleaner has a few options to support connecting to Local Kodi databases, MySQL databases, limit the number of database backups to keep and to adjust the level of cleaning on the video database files table.  <br>
 
-![setting3](https://github.com/jbinkley60/plugin.program.kscleaner/assets/63779136/d8732377-2bd3-4ab3-aa95-53a78ac62c9a)
+![setting6](https://github.com/user-attachments/assets/98827eef-bfa3-4daf-919f-abc1276da3b5)
+
 
 
 <br>
@@ -16,6 +17,7 @@ The Kodi selective Cleaner has a few options to support connecting to Local Kodi
 **MySQL Video Database Name** - Enter a new value for your MySQL video DB name to override your advancedsettings.xml file name or default.   <br>
 **MySQL Video Music Name** - Enter a new value for your MySQL music DB name to override your advancedsettings.xml file name or default.    <br>
 **Retain Analysis Files** - Enabled keeps all copies of analysis text files and CSV output files.  Disabled only keeps the copies during the current KS Cleaner session and old files are deleted when the addon restarts.  Enabled is default.  This option can be helpful when you are running Kodi on devices with limited storage capacity <br>
+**Clean Record text Color** - Selct color for database records which will be cleaned.  Blue is default. <br>
 
 <br>
 
