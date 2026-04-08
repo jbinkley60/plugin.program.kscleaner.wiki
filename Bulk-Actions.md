@@ -1,3 +1,7 @@
+**April 8, 2026**
+
+**This page is still under construction**
+
 ### Episodes
 
 This is an example of the bulk actions proposed for episodes.  
@@ -14,6 +18,6 @@ After selecting OK again a popup success dialog box is presented.
 
 ![episodes3](https://github.com/user-attachments/assets/86cb4766-a443-41e1-8b9a-6d90dea6d753)
 
-I can then use the log viewer to see the specific actions which were performed.
+I can then use the KS Cleaner [log viewer](https://github.com/jbinkley60/plugin.program.kscleaner/wiki/View-Logs) to see the specific actions which were performed.
 
 ![episodes4](https://github.com/user-attachments/assets/479bb904-0188-4942-a92f-f8ea11183cc1)
