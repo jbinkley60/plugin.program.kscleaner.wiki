@@ -1,4 +1,4 @@
-**April 8, 2026**
+**April 9, 2026**
 
 **This page is still under construction**
 
@@ -10,9 +10,10 @@ When browsing through TV shows you will be able to select any or all episodes to
 
 ![episodes1](https://github.com/user-attachments/assets/679fa266-a483-44af-90d3-1385f2e690c8)
 
-In this example I selected all episodes.  Once I select OK I am brought to a menu of available actions to perform.  Only the first 3 actions are available in the current test release.:
+In this example I selected all episodes.  Once I select OK I am brought to a menu of available actions to perform.  All actions except Remove from Kodi DB are are available in the current test release.:
 
-![episodes2](https://github.com/user-attachments/assets/c6e3a342-c0cb-484a-823d-11ead1a6d41c)
+![episodes6](https://github.com/user-attachments/assets/ca439ea1-967e-4a52-a6a9-7d1bf3ed688b)
+
 
 After selecting OK again a popup success dialog box is presented.
 
@@ -21,3 +22,7 @@ After selecting OK again a popup success dialog box is presented.
 I can then use the KS Cleaner [log viewer](https://github.com/jbinkley60/plugin.program.kscleaner/wiki/View-Logs) to see the specific actions which were performed.
 
 ![episodes4](https://github.com/user-attachments/assets/479bb904-0188-4942-a92f-f8ea11183cc1)
+
+For the Video artwork Validation results, all checks are written to the KS Cleaner [log viewer](https://github.com/jbinkley60/plugin.program.kscleaner/wiki/View-Logs) and a popup summary result is displayed.
+
+![episodes5](https://github.com/user-attachments/assets/cacc7137-2f5f-4646-be14-8b96bc54f0b0)
