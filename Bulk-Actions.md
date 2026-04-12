@@ -1,4 +1,4 @@
-**April 9, 2026**
+**April 12, 2026**
 
 **This page is still under construction**
 
@@ -26,3 +26,6 @@ I can then use the KS Cleaner [log viewer](https://github.com/jbinkley60/plugin.
 For the Video artwork Validation results, all checks are written to the KS Cleaner [log viewer](https://github.com/jbinkley60/plugin.program.kscleaner/wiki/View-Logs) and a popup summary result is displayed.
 
 ![episodes5](https://github.com/user-attachments/assets/cacc7137-2f5f-4646-be14-8b96bc54f0b0)
+
+![art_status1](https://github.com/user-attachments/assets/bde221cf-edb2-4069-8fb8-7ca5d1766430)
+
