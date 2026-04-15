@@ -29,3 +29,8 @@ For the Video artwork Validation results, all checks are written to the KS Clean
 
 ![art_status1](https://github.com/user-attachments/assets/bde221cf-edb2-4069-8fb8-7ca5d1766430)
 
+<img width="1400" height="800" alt="art_status2" src="https://github.com/user-attachments/assets/decc1af8-482b-4068-894d-1a789f707e36" />
+
+<img width="1322" height="658" alt="art_status3" src="https://github.com/user-attachments/assets/997a3dea-92e5-4d12-92c0-8429cf88d2d7" />
+
+<img width="1396" height="800" alt="art_status4" src="https://github.com/user-attachments/assets/679d1c54-e616-4e2c-9983-14826f211d92" />
