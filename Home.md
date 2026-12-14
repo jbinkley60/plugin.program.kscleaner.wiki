@@ -18,7 +18,7 @@ Kodi has multiple databases designed to provide a rich set of features to maximi
 • [Duplicate Media Analysis](https://github.com/jbinkley60/plugin.program.kscleaner/wiki/Database-Analyzer#duplicate-video-media-analysis) to find duplicate content in your Kodi Library *****New**  <br>
 • Menu item for selective [database backups](
 https://github.com/jbinkley60/plugin.program.kscleaner/wiki/Database-Backup) with a setting on how many backups to retain  <br>
-• Kodi 19, 20 and 21 support  <br>
+• Kodi 19 - 22 support  <br>
 • [Detailed logging](https://github.com/jbinkley60/plugin.program.kscleaner/wiki/View-Logs) with history with CSV export  <br>
      
 
