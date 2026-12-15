@@ -15,9 +15,9 @@ Kodi has multiple databases designed to provide a rich set of features to maximi
 • Movies and music videos will allow individual or multiple selections of deletions  *****Future**   <br> 
 • Removal of all associated data with selected deletions (i.e. artwork, actors, directors, textures cache etc..) *****Future**   <br> 
 • [Database analyzer](https://github.com/jbinkley60/plugin.program.kscleaner/wiki/Database-Analyzer) to identify orphaned data and automatic cleaning  <br>
-• [Duplicate Media Analysis](https://github.com/jbinkley60/plugin.program.kscleaner/wiki/Database-Analyzer#duplicate-video-media-analysis) to find duplicate content in your Kodi Library *****New**  <br>
-• Menu item for selective [database backups](
-https://github.com/jbinkley60/plugin.program.kscleaner/wiki/Database-Backup) with a setting on how many backups to retain  <br>
+• [Duplicate Media Analysis](https://github.com/jbinkley60/plugin.program.kscleaner/wiki/Database-Analyzer#duplicate-video-media-analysis) to find duplicate content in your Kodi Library   <br>
+• Menu item for selective [database backups](https://github.com/jbinkley60/plugin.program.kscleaner/wiki/Database-Backup) with a setting on how many backups to retain  <br>
+• Menu option to performance Kodi database [maintenance activities](https://github.com/jbinkley60/plugin.program.kscleaner/wiki/Maintenance) to improve performance or reclaim wasted space *****New** <br>
 • Kodi 19 - 22 support  <br>
 • [Detailed logging](https://github.com/jbinkley60/plugin.program.kscleaner/wiki/View-Logs) with history with CSV export  <br>
      
