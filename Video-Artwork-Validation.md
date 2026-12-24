@@ -14,19 +14,19 @@ When selecting the Video Artwork Validation from the main menu a selection dialo
 
 One you select the media type a menu of functions to perform is available.  These are the same functions as with the Video Database Analyzer in Kodi Selective Cleaner.
 
-<img width="1396" height="800" alt="art_status4" src="https://github.com/user-attachments/assets/ac575db2-bec4-4380-90b1-7d809015ea16" />
+<img width="1396" height="700" alt="art_status4" src="https://github.com/user-attachments/assets/ac575db2-bec4-4380-90b1-7d809015ea16" />
 
 <br><br>
 
 After selecting the function you will see the progress indicator as validation is performed.  In this example all artwork was skipped due to it being web hosted.
 
-<img width="1396" height="800" alt="art_status1" src="https://github.com/user-attachments/assets/311ede49-5b63-4258-a51c-7940a81fd7fc" />
+<img width="1396" height="700" alt="art_status1" src="https://github.com/user-attachments/assets/311ede49-5b63-4258-a51c-7940a81fd7fc" />
 
 <br><br>
 
 Analyzing the artwork will present a summary of the analysis when completed.
 
-<img width="1265" height="800" alt="art_status5" src="https://github.com/user-attachments/assets/da16865e-f1b3-4b90-a4c5-a93b685e7269" />
+<img width="1265" height="700" alt="art_status5" src="https://github.com/user-attachments/assets/da16865e-f1b3-4b90-a4c5-a93b685e7269" />
 
 <br><br>
 
