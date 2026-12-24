@@ -86,10 +86,14 @@ The Artwork Settings control how the Kodi Selective Cleaner Video Artwork Valida
 
 ### Maintenance Settings
 
-beginning with version 1.0.10 of the Kodi Selective Cleaner various Kodi database maintenance tools were added to improve the ability to manage the performance and size of your Kodi databases. These settings control how those various maintenance functions operate.
+Beginning with version 1.0.10 of the Kodi Selective Cleaner various [Kodi database maintenance tools](https://github.com/jbinkley60/plugin.program.kscleaner/wiki/Maintenance) were added to improve the ability to manage the performance and size of your Kodi databases. These settings control how those various maintenance functions operate and are enabled / disabled.
 
-<img width="1269" height="800" alt="setting16" src="https://github.com/user-attachments/assets/f6849b53-1a9a-4e59-aeb0-f8bf47eb61fd" />
+<img width="1272" height="800" alt="setting16" src="https://github.com/user-attachments/assets/bbaaccd6-08ca-465b-a880-6f6d1b79f129" />
 
+
+**Database Backup Utilities** - Enabled adds an additional set of menu items to perform various database backup options for Kodi local databases.  Default is enabled. < br>
+**Database Maintenance Options** - Enabled adds an additional set of menu items to perform various database maintenance activities for Kodi local databases.  Default is disabled. <br>
+**Automatic Database Backup Reminder** - Enabled adds an automatic database backup reminder when performing certain database maintenance activities. Default is enabled. <br>
 
 
 <br>
