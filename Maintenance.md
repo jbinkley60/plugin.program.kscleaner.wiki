@@ -1,7 +1,7 @@
-The Kodi Selective Cleaner offers a set of Kodi database maintenance utilities to provide visibility into your databases as well as performing certain DBA (Database Administrator) functions to improve performance, space space etc.  It is highly recommended that you [create a backup](https://github.com/jbinkley60/plugin.program.kscleaner/wiki/Database-Backup) before performing the maintenance functions such as shrink/vacuum or reindexing.  None of these functions should cause any issues with your Kodi database but having a backup is best practice.. 
+The Kodi Selective Cleaner offers a set of Kodi database maintenance utilities to provide visibility into your databases as well as performing certain DBA (Database Administrator) functions to improve performance, space space etc.  It is highly recommended that you [create a backup](https://github.com/jbinkley60/plugin.program.kscleaner/wiki/Database-Backup) before performing the maintenance functions such as shrink/vacuum or reindexing.  None of these functions should cause any issues with your Kodi database but having a backup is best practice.  Control of whether these maintenance features are available is controlled through the [Maintenance Settings](https://github.com/jbinkley60/plugin.program.kscleaner/wiki/Cleaner-Options#artwork-settings).
 
 
-Last updated December 15, 2026
+Last updated December 24, 2026
 
 When selecting the Database Maintenance option from the main menu a selection dialog menu will appear for selecting which databases and functions to perform.
 
