@@ -6,7 +6,7 @@ Beginning with Kodi Selective Cleaner version 1.0.10a a new feature called Video
 
 Last updated December 24, 2026
 
-When selecting the Video artwork Validation from the main menu a selection dialog menu will appear to select which media types to perform the artwork validation.  These are the various media types in the Kodi Video Database which have associated artwork.
+When selecting the Video Artwork Validation from the main menu a selection dialog menu will appear to select which media types to perform the artwork validation.  These are the various media types in the Kodi Video Database which have associated artwork.
 
 <img width="1400" height="800" alt="art_status2" src="https://github.com/user-attachments/assets/752e64cb-98ff-4998-a1ce-4c6ed4086ffa" />
 
@@ -18,7 +18,7 @@ One you select the media type a menu of functions to perform is available.  Thes
 
 <br><br>
 
-After selecting the function you will see the progress indicator as validation is performed.
+After selecting the function you will see the progress indicator as validation is performed.  In this example all artwork was skipped due to it being web hosted.
 
 <img width="1396" height="800" alt="art_status1" src="https://github.com/user-attachments/assets/311ede49-5b63-4258-a51c-7940a81fd7fc" />
 
