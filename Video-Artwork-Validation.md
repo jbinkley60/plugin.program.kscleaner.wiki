@@ -1,6 +1,6 @@
 Beginning with Kodi Selective Cleaner version 1.0.10a a new feature called Video Artwork Validation was added.  Enabling this feature is through the [Artwork Settings](https://github.com/jbinkley60/plugin.program.kscleaner/wiki/Cleaner-Options#artwork-settings) options.  The purpose of Video Artwork Validation is to ensure Kodi Video database art table entries are valid and point to artwork files which exist.  
 
-**Note that remote web hosted artwork is currently skipped from validation.  This is to avoid hammering web servers hosting the artwork.  This capability can be added to Kodi Selective Cleaner if thee is enough user requests.  A throttling mechanism would need to be added.** 
+**Note that remote web hosted artwork is currently skipped from validation.  This is to avoid hammering web servers hosting the artwork.  This capability can be added to Kodi Selective Cleaner if there is enough user requests.  A throttling mechanism would need to be added.** 
 
 <br>
 
