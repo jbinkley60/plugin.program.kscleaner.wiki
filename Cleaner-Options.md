@@ -1,11 +1,13 @@
-Last updated November 22, 2024
+Last updated December 24, 2026
 
 ### Addon Settings
 
+### General Settings
 
 The Kodi selective Cleaner has a few options to support connecting to Local Kodi databases, MySQL databases, limit the number of database backups to keep and to adjust the level of cleaning on the video database files table.  <br>
 
-![setting6](https://github.com/user-attachments/assets/98827eef-bfa3-4daf-919f-abc1276da3b5)
+<img width="1288" height="800" alt="setting13" src="https://github.com/user-attachments/assets/46df2997-c596-4c65-9d4e-1e692f0f6c29" />
+
 
 
 
@@ -44,11 +46,13 @@ For the actual MySQL database name the order of operation:
 
 Settings in this section affect how KS Cleaner works with your Kodi video database.
 
-![setting4](https://github.com/jbinkley60/plugin.program.kscleaner/assets/63779136/e7d732a2-d7ed-4557-a253-f65fa7604af2)
+<img width="1370" height="800" alt="setting14" src="https://github.com/user-attachments/assets/81fb2a3a-183c-4a52-a62b-b01266cad83f" />
+
 
 **Analyze All Tables Option** - This option adds a menu selection to the Video analyzer which allows analyzing all tables at once vs. table-by-table. You can specify the output format to be either GUI, a text file or both.  Off removes this menu option from the video database analyzer.  Default is GUI.<br>
 **Clean All Tables Option** - This option adds a menu selection to the Video analyzer which allows cleaning all tables at once vs. table-by-table. <br>
 **Video DB File Table Strict Cleaning** - Enable to enforce file table entries are matched to movies, music and music video table entries.  The default is disabled. <br>
+**Video DB Path Table Loose Cleaning** - Enable to reduce path table strictness and check for path entries with just missing parent paths.  See KS Cleaner Wiki for more information.  The default is disabled. <br>
 **Duplicate Video Media Analysis** - When enabled adds a Video analyzer option to enable finding duplicate movies, TV episodes and music video items in your Kodi library. You can specify the output format to be either GUI, a text file or both.  Off removes this menu option from the video database analyzer.  Default is GUI.<br> 
 **Enhanced Duplicate Episode Analysis** - Normal episode duplicate analysis compares the TV Show, Season and Episode.  Enhanced adds the episode first aired time.  This is to handle situations when multiple TV Shows do not have a unique TV Show name, don't follow the standard Kodi s0xe00x naming standard or show up as false positive duplicates.  Default is disabled. <br>
 
@@ -60,12 +64,34 @@ Settings in this section affect how KS Cleaner works with your Kodi video databa
 
 Settings in this section affect how KS Cleaner works with your Kodi music database.
 
-![setting5](https://github.com/jbinkley60/plugin.program.kscleaner/assets/63779136/10daf70b-6465-49fd-8540-1095be82cdd1)
+<img width="1268" height="800" alt="setting15" src="https://github.com/user-attachments/assets/036443c2-2494-4f0f-beb0-39d5f9428166" />
+
 
 **Verify MusicDB Triggers** - When enabled Kodi Selective Cleaner will verify and repair any missing triggers in the MusicDB database.  This is to address an earlier Kodi bug which has been fixed in recent releases. Default is disabled.  This feature may be removed at some point in the future.<br>
 
 <br>
+
+### Artwork Settings
+
+The Artwork Settings control how the Kodi Selective Cleaner Video Artwork Validation feature operates.
+
+<img width="1402" height="800" alt="setting12" src="https://github.com/user-attachments/assets/ce942972-ae39-4062-a154-4c5f70aaf137" />
+
 <br>
+
+**Video Artwork Validation** - Enabled adds an additional menu option for validating whether video artwork items exist and an option for cleaning missing artwork.  Default is disabled. <br>
+**Detailed Artwork Validation Logging** - Enabled provides detailed artwork validation logging for success, failures and URL based skips.  Disabled only logs artwork validation failures.  Default is disabled.
+
+<br>
+
+### Maintenance Settings
+
+beginning with version 1.0.10 of the Kodi Selective Cleaner various Kodi database maintenance tools were added to improve the ability to manage the performance and size of your Kodi databases. These settings control how those various maintenance functions operate.
+
+<img width="1269" height="800" alt="setting16" src="https://github.com/user-attachments/assets/f6849b53-1a9a-4e59-aeb0-f8bf47eb61fd" />
+
+
+
 <br>
 <br>
 
